@@ -6,6 +6,10 @@ PRODUCT_SOONG_NAMESPACES += \
     vendor/xiaomi/pipa
 
 PRODUCT_COPY_FILES += \
+    vendor/xiaomi/pipa/proprietary/vendor/firmware/novatek_nt36532_m82_mp_tm.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/novatek_nt36532_m82_mp_tm.bin \
+    vendor/xiaomi/pipa/proprietary/vendor/firmware/novatek_nt36532_m82_mp_csot.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/novatek_nt36532_m82_mp_csot.bin \
+    vendor/xiaomi/pipa/proprietary/vendor/firmware/novatek_nt36532_m82_fw_tm.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/novatek_nt36532_m82_fw_tm.bin \
+    vendor/xiaomi/pipa/proprietary/vendor/firmware/novatek_nt36532_m82_fw_csot.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/novatek_nt36532_m82_fw_csot.bin \
     vendor/xiaomi/pipa/proprietary/system_ext/etc/permissions/com.android.hotwordenrollment.common.util.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/com.android.hotwordenrollment.common.util.xml \
     vendor/xiaomi/pipa/proprietary/vendor/etc/acdbdata/Forte/Forte_Bluetooth_cal.acdb:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/Forte/Forte_Bluetooth_cal.acdb \
     vendor/xiaomi/pipa/proprietary/vendor/etc/acdbdata/Forte/Forte_General_cal.acdb:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/Forte/Forte_General_cal.acdb \
